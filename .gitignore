@@ -1,0 +1,6 @@
+.venv/
+dataset_fruits_detection/
+runs/
+yolov8s.pt
+__pycache__/
+.ipynb_checkpoints/
